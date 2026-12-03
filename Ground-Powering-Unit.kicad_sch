@@ -1405,7 +1405,7 @@
 		)
 		(uuid "568eebab-c6b8-467b-999c-c9b09db4e05c")
 	)
-	(text "Resistance: 9V/0.02A = 450 Ohms"
+	(text "Resistance: 9V/0.02A = ~470 Ohms (standard size)"
 		(exclude_from_sim no)
 		(at 109.982 125.222 0)
 		(effects
@@ -1507,7 +1507,7 @@
 		)
 		(uuid "aa9853fd-3543-4033-96b8-8a7cb0e648e6")
 	)
-	(text "Safety margins: 0.6W"
+	(text "Safety margins: 0.5W"
 		(exclude_from_sim no)
 		(at 109.22 132.588 0)
 		(effects
@@ -2606,7 +2606,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "450"
+		(property "Value" "470"
 			(at 111.76 99.0599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2617,7 +2617,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal"
 			(at 107.442 97.79 90)
 			(hide yes)
 			(show_name no)
