@@ -4627,7 +4627,7 @@
 		(uuid "0d48f5dc-986c-4c6b-b708-bc179c2ebde1")
 	)
 	(gr_text "PCB Designer: Liam Merchant"
-		(at 122.5 69.75 0)
+		(at 123.75 69.75 0)
 		(layer "F.SilkS")
 		(uuid "3f6c3d59-6d53-46e1-984d-08dd12caf071")
 		(effects
