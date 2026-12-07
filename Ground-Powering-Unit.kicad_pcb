@@ -1944,7 +1944,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.digikey.ca/en/products/detail/qt-brightek-qtb/QBL8IB60D/9354289?s=N4IgjCBcoMwOxVAYygMwIYBsDOBTANCAPZQDaIMATAAwAstEAuoQA4AuUIAymwE4CWAOwDmIAL6FaANkQgUkDDgLEyISpQCcGyk1YdI3PkNESQUjbPmK8hEpHIMwADg0JmIdpx4CR4wjDALaDk0LBsVe3A4GGopJxBCMDhHAFYEqJTqDTT3TwNvYz8QFMo04Ksw5TtyKjoGEFz9Qx8TQgBaSksoPgBXKtUc0zag5G7ePttVJjFTTsjMXAATBrEgA"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
